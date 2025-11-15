@@ -1,0 +1,104 @@
+__pycache__
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode
+.vscode/
+.history/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment / sensitive files
+.env
+.env.*
+*.secret
+*.pem
+*.key
+
+# IMPORTANT: Never commit SSH keys
+id_rsa*
+id_ed25519*
+*.pub
+
+### -------------------------------------------------------
+### Frontend (Vite + React)
+### -------------------------------------------------------
+node_modules/
+dist/
+build/
+.cache/
+vite.config.ts.timestamp*
+*.tsbuildinfo
+
+# Dependencies
+package-lock.json
+pnpm-lock.yaml
+yarn.lock   # optional keep/remove based on your workflow
+
+### -------------------------------------------------------
+### Python backend (FastAPI)
+### -------------------------------------------------------
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Builds
+build/
+develop-eggs/
+dist/
+eggs/
+parts/
+sdist/
+pip-wheel-metadata/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Caches
+*.egg-info/
+.cache/
+.mypy_cache/
+.pytest_cache/
+pytestdebug.log
+
+### -------------------------------------------------------
+### IDE tools
+### -------------------------------------------------------
+.idea/
+*.iml
+
+### -------------------------------------------------------
+### Coverage
+### -------------------------------------------------------
+.coverage
+coverage.xml
+htmlcov/
+
+### -------------------------------------------------------
+### Project-specific (optional)
+### -------------------------------------------------------
+# Audio or large files (if generated)
+audio/
+recordings/
+*.wav
+*.mp3
+
+# Temp API outputs
+tmp/
+data/
+results/
